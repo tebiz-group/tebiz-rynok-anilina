@@ -8,22 +8,28 @@
   "title": "Анализ рынка анилина в России",
   "url": "https://tebiz.ru/mi/rynok-anilina-v-rossii",
   "description": "",
-  "version": "2026.2",
-  "generated_at": "2026-12-30T15:00:06+00:00",
+  "version": "2027.1",
+  "generated_at": "2027-01-02T16:12:17+00:00",
   "market": {
     "growth_tag": "Стабильный",
     "import_trend": true,
     "forecast_tag": "Стабильный прогноз",
     "sector": "Прочее",
-    "period": "",
-    "pages": "",
     "updated": "",
-    "price_rub": 109800,
     "hs6": [],
     "okpd2": [],
     "trends": [],
     "patterns": [],
     "sections": [],
-    "signals": []
+    "signals": [],
+    "manufacturers": [
+      "ПАО `ХИМПРОМ`"
+    ],
+    "brands": [
+      "CONNELL CHEMICAL INDUSTRY",
+      "CF",
+      "WANHUA CHEMICAL GROUP CO"
+    ],
+    "siblings": []
   }
 }
